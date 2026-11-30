@@ -1,0 +1,35 @@
+name: LuxCar
+options:
+  bundleIdPrefix: com.luxcar
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+targets:
+  LuxCar:
+    type: application
+    platform: iOS
+    sources:
+      - LuxCar
+      - Shared
+    dependencies:
+      - target: CarWidget
+        embed: true
+    info:
+      path: LuxCar/Info.plist
+      properties:
+        CFBundleDisplayName: 豪车助手
+        UILaunchScreen: {}
+
+  CarWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - CarWidget
+      - Shared
+    info:
+      path: CarWidget/Info.plist
+      properties:
+        CFBundleDisplayName: 豪车车控
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
