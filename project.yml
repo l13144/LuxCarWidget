@@ -15,6 +15,7 @@ targets:
       - Assets.xcassets
     settings:
       base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leoobot.app
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     dependencies:
       - target: CarWidget
@@ -31,6 +32,9 @@ targets:
     sources:
       - CarWidget
       - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leoobot.app.CarWidget
     info:
       path: CarWidget/Info.plist
       properties:
