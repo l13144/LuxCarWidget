@@ -44,7 +44,7 @@ struct ContentView: View {
                         VStack(alignment: .leading, spacing: 8) {
                             Label("如何添加小组件", systemImage: "rectangle.on.rectangle")
                                 .font(.subheadline.bold())
-                            Text("1. 长按桌面空白处进入编辑模式\n2. 点左上角 + 搜索「豪车车控」\n3. 选择中尺寸小组件添加\n4. 小组件数据为模拟演示数据，随时间自动变化")
+                            Text("1. 长按桌面空白处进入编辑模式\n2. 点左上角 + 搜索「Leoobot」\n3. 选择中尺寸小组件添加\n4. 小组件数据为模拟演示数据，随时间自动变化")
                                 .font(.caption)
                                 .foregroundColor(.secondary)
                         }
@@ -58,7 +58,7 @@ struct ContentView: View {
                 }
                 .padding()
             }
-            .navigationTitle("豪车助手")
+            .navigationTitle("Leoobot")
         }
     }
 
