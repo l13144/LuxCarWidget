@@ -38,8 +38,8 @@ struct LuxCarWidget: Widget {
         StaticConfiguration(kind: "LuxCarWidget", provider: CarStatusProvider()) { entry in
             CarWidgetEntryView(entry: entry)
         }
-        .configurationDisplayName("豪车车控")
-        .description("仿豪车车况桌面小组件（模拟数据）")
+        .configurationDisplayName("Leoobot")
+        .description("Ace Lee Roboot 出品 · 仿豪车车况小组件（模拟数据）")
         .supportedFamilies([.systemMedium])
     }
 }
