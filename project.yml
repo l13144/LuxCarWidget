@@ -12,13 +12,17 @@ targets:
     sources:
       - LuxCar
       - Shared
+      - Assets.xcassets
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     dependencies:
       - target: CarWidget
         embed: true
     info:
       path: LuxCar/Info.plist
       properties:
-        CFBundleDisplayName: 豪车助手
+        CFBundleDisplayName: Leoobot
         UILaunchScreen: {}
 
   CarWidget:
@@ -30,6 +34,6 @@ targets:
     info:
       path: CarWidget/Info.plist
       properties:
-        CFBundleDisplayName: 豪车车控
+        CFBundleDisplayName: Leoobot
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
